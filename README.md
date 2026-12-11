@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  Official NBU rates, Ukrainian bank card rates, and crypto quotes with history since 2003. Auto-updated every 30 min via GitHub Actions.
+  Відкрита база фінансових даних України у форматі JSON: курси НБУ, банки, обмінники, криптовалюти, акції та історія котирувань. | Open financial dataset of Ukraine.
 </p>
 
 <p align="center">
